@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+
+# Результаты анализа
+analysis_results.json
+analysis_results.csv
+*.log
+test_*.docx
+test_*.pdf
+
+# Временные файлы
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Системные файлы
+.DS_Store

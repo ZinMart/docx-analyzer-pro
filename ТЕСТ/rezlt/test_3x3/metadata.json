@@ -1,0 +1,84 @@
+{
+  "stats": {
+    "paragraphs": 68,
+    "images": 3,
+    "tables": 18,
+    "sections": 1,
+    "pages": 4,
+    "charts": 0,
+    "equations": 2,
+    "shapes": 0,
+    "hyperlinks": 68,
+    "other_elements": 53
+  },
+  "file_metadata": {
+    "filename": "test_3x3.docx",
+    "filepath": "D:/DOXC Analyzer/ТЕСТ/test_3x3.docx",
+    "size_bytes": 518434,
+    "size_mb": 0.4944171905517578,
+    "file_extension": ".docx",
+    "title": "Без названия",
+    "author": "Мартынюк Зиновий Петрович",
+    "created": "2026-01-19 07:42:00",
+    "modified": "2026-01-19 07:46:00",
+    "last_modified_by": "Мартынюк Зиновий Петрович",
+    "revision": 1,
+    "category": "Не указана",
+    "keywords": "Нет",
+    "comments": "Нет комментариев"
+  },
+  "extract_results": {
+    "text_file": "D:/DOXC Analyzer/ТЕСТ/rezlt\\test_3x3\\text\\document_text.txt",
+    "images": [
+      {
+        "original_name": "image1.jpg",
+        "saved_name": "R00001.jpg",
+        "path": "D:/DOXC Analyzer/ТЕСТ/rezlt\\test_3x3\\images\\R00001.jpg",
+        "size_bytes": 36324
+      },
+      {
+        "original_name": "image3.jpeg",
+        "saved_name": "R00002.jpeg",
+        "path": "D:/DOXC Analyzer/ТЕСТ/rezlt\\test_3x3\\images\\R00002.jpeg",
+        "size_bytes": 134180
+      },
+      {
+        "original_name": "image2.jpeg",
+        "saved_name": "R00003.jpeg",
+        "path": "D:/DOXC Analyzer/ТЕСТ/rezlt\\test_3x3\\images\\R00003.jpeg",
+        "size_bytes": 327273
+      }
+    ],
+    "tables": [
+      {
+        "table_number": 1,
+        "filename": "T00001.csv",
+        "path": "D:/DOXC Analyzer/ТЕСТ/rezlt\\test_3x3\\tables\\T00001.csv",
+        "rows": 6,
+        "columns": 5,
+        "has_content": false,
+        "is_empty": true
+      },
+      {
+        "table_number": 2,
+        "filename": "T00002.csv",
+        "path": "D:/DOXC Analyzer/ТЕСТ/rezlt\\test_3x3\\tables\\T00002.csv",
+        "rows": 5,
+        "columns": 10,
+        "has_content": false,
+        "is_empty": true
+      },
+      {
+        "table_number": 3,
+        "filename": "T00003.csv",
+        "path": "D:/DOXC Analyzer/ТЕСТ/rezlt\\test_3x3\\tables\\T00003.csv",
+        "rows": 8,
+        "columns": 3,
+        "has_content": false,
+        "is_empty": true
+      }
+    ],
+    "other_files": [],
+    "instruction_file": "D:/DOXC Analyzer/ТЕСТ/rezlt\\test_3x3\\INSTRUCTIONS_FOR_DEEPSEEK.txt"
+  }
+}
